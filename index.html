@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netaji Institute of Computer Education &amp; NICE Academy | Adoni</title>
+  <meta name="description" content="ISO 9001:2015 Certified Computer Education, NICE Academy Study Hall (CC Camera Control with Hostel), Navodaya/Sainik/Gurukula Coaching, Special Tuitions &amp; Netaji Talent Test in Adoni." />
+
+  <!-- Fonts: Outfit (Display) + Plus Jakarta Sans (Body) + Noto Sans Telugu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar" role="region" aria-label="Contact and Certification">
+    <div class="container top-bar__inner">
+      <div class="top-bar__item">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="topbar_iso">ISO 9001:2015 Certified &bull; Adoni</span>
+      </div>
+      <div class="top-bar__actions">
+        <a href="tel:9963703868" class="top-bar__link">📞 9963703868</a>
+        <span class="top-bar__sep hide-xs" aria-hidden="true">&bull;</span>
+        <a href="tel:8331003868" class="top-bar__link hide-xs">8331003868</a>
+        <span class="top-bar__sep hide-xs" aria-hidden="true">&bull;</span>
+        <a href="tel:9494600378" class="top-bar__link hide-xs">9494600378</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="Netaji Institute and NICE Academy Home">
+        <div class="brand__logo-ring">
+          <img src="assets/nice-logo.png" alt="NICE Logo" class="brand__logo" width="42" height="42" />
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">NETAJI &bull; NICE</span>
+          <span class="brand__subtitle">ISO 9001:2015 &bull; Adoni</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="#programs" class="nav-link" data-i18n="nav_programs">Courses</a>
+        <a href="#talent-test" class="nav-link" data-i18n="nav_talent">Talent Test</a>
+        <a href="#study-hall" class="nav-link" data-i18n="nav_study_hall">Study Hall</a>
+        <a href="#campuses" class="nav-link" data-i18n="nav_campuses">Campuses</a>
+      </nav>
+
+      <div class="header__controls">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-switch="en">EN</button>
+          <button type="button" class="lang-btn" data-lang-switch="te">తెలుగు</button>
+        </div>
+
+        <button type="button" class="btn btn--glow btn--sm hide-mobile" data-open-modal="General Admission">
+          <span data-i18n="btn_enroll">Enroll Now</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer__inner">
+        <a href="#about" class="mobile-link" data-i18n="nav_about">About Us</a>
+        <a href="#programs" class="mobile-link" data-i18n="nav_programs">Courses</a>
+        <a href="#talent-test" class="mobile-link" data-i18n="nav_talent">Talent Test</a>
+        <a href="#study-hall" class="mobile-link" data-i18n="nav_study_hall">Study Hall</a>
+        <a href="#campuses" class="mobile-link" data-i18n="nav_campuses">Campuses</a>
+        <button type="button" class="btn btn--glow btn--full" data-open-modal="General Admission" data-i18n="btn_enroll">Enroll Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Dark Luxury Aurora Hero -->
+    <section class="hero">
+      <div class="hero__aurora hero__aurora--one" aria-hidden="true"></div>
+      <div class="hero__aurora hero__aurora--two" aria-hidden="true"></div>
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <!-- Official Logo Crest Bar -->
+          <div class="trust-crests" aria-label="Official Affiliations">
+            <div class="crest-pill">
+              <img src="assets/nice-logo.png" alt="NICE Emblem" width="32" height="32" />
+              <span>NICE Academy</span>
+            </div>
+            <div class="crest-pill crest-pill--gold">
+              <img src="assets/iso-badge.png" alt="ISO 9001:2015 Certified" width="32" height="32" />
+              <span>ISO 9001:2015</span>
+            </div>
+            <div class="crest-pill">
+              <img src="assets/sarva-logo.png" alt="Sarva IT India" width="32" height="32" />
+              <span>Sarva IT (India)</span>
+            </div>
+          </div>
+
+          <div class="hero__tagline-pill">
+            <span class="sparkle-icon" aria-hidden="true">✦</span>
+            <span data-i18n="hero_pill_2">Future Redefined &bull; Happy Learning Center</span>
+          </div>
+
+          <h1 class="hero__title" data-i18n="hero_title">
+            Shaping Futures with <span class="text-gold-gradient">Computer Mastery</span> &amp; <span class="text-rose-gradient">Academic Excellence</span>
+          </h1>
+
+          <p class="hero__desc" data-i18n="hero_desc">
+            Netaji Institute of Computer Education &amp; NICE Academy — Adoni's premier destination for Software &amp; Hardware Diplomas, Navodaya, Sainik &amp; Gurukula coaching, CCTV-monitored Study Hall with Hostel, and weekly Prize-Money Talent Tests.
+          </p>
+
+          <div class="hero__cta">
+            <button type="button" class="btn btn--glow btn--lg" data-open-modal="Free Career Guidance & Admission">
+              <span data-i18n="hero_cta_primary">Get Free Career Guidance</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#talent-test" class="btn btn--glass btn--lg" data-i18n="hero_cta_secondary">
+              Sunday Talent Test
+            </a>
+          </div>
+
+          <!-- Animated Stat Counters -->
+          <div class="hero__stats">
+            <div class="glass-stat">
+              <strong class="glass-stat__val" data-count-to="20" data-suffix="+">20+</strong>
+              <span class="glass-stat__lbl" data-i18n="stat_2">Courses &amp; Streams</span>
+            </div>
+            <div class="glass-stat">
+              <strong class="glass-stat__val" data-count-to="2000" data-prefix="₹">₹2,000</strong>
+              <span class="glass-stat__lbl" data-i18n="stat_3">Weekly Prize Pool</span>
+            </div>
+            <div class="glass-stat">
+              <strong class="glass-stat__val">ISO</strong>
+              <span class="glass-stat__lbl" data-i18n="stat_1">9001:2015 Certified</span>
+            </div>
+            <div class="glass-stat">
+              <strong class="glass-stat__val">24/7</strong>
+              <span class="glass-stat__lbl" data-i18n="stat_4">CCTV Hall &amp; Hostel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Pass Card with Live Countdown -->
+        <aside class="hero__panel" aria-label="Next Sunday Talent Test Countdown">
+          <div class="ticket-card">
+            <div class="ticket-card__ribbon">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="spotlight_badge">Every Sunday &bull; 10 AM – 1 PM</span>
+            </div>
+
+            <div class="ticket-card__head">
+              <img src="assets/nice-logo.png" alt="NICE Academy Logo" class="ticket-logo" width="48" height="48" />
+              <div>
+                <span class="ticket-kicker" data-i18n="spotlight_kicker">NICE Academy Presents</span>
+                <h2 class="ticket-title" data-i18n="spotlight_title">Netaji Talent Test</h2>
+              </div>
+            </div>
+
+            <!-- Live Countdown Grid -->
+            <div class="countdown-panel">
+              <div class="countdown-panel__label">
+                <span data-i18n="next_test_label">Next Exam Date:</span>
+                <strong id="nextSundayDate">Loading...</strong>
+              </div>
+              <div class="countdown-timer" id="countdownTimer" aria-label="Countdown to next Sunday Talent Test">
+                <div class="cd-unit"><strong id="cdDays">00</strong><span>Days</span></div>
+                <div class="cd-unit"><strong id="cdHours">00</strong><span>Hrs</span></div>
+                <div class="cd-unit"><strong id="cdMins">00</strong><span>Min</span></div>
+                <div class="cd-unit"><strong id="cdSecs">00</strong><span>Sec</span></div>
+              </div>
+            </div>
+
+            <ul class="ticket-perks">
+              <li><span>🏆</span> <span data-i18n="spot_2">Prizes: ₹500, ₹1,000, ₹1,500 &amp; ₹2,000</span></li>
+              <li><span>🎯</span> <span data-i18n="spot_1">Up to 2nd Class to Inter &amp; Above</span></li>
+              <li><span>📚</span> <span data-i18n="spot_3">Special Tuitions: SSC, Inter, Diploma, B.Tech</span></li>
+              <li><span>🧭</span> <span data-i18n="spot_4">Free Career Guidance Included</span></li>
+            </ul>
+
+            <button type="button" class="btn btn--gold btn--full shimmer-btn" data-open-modal="Netaji Talent Test Registration">
+              <span data-i18n="spotlight_cta">Register Now (Fee From ₹50)</span>
+            </button>
+
+            <p class="ticket-quote">“చదువే నీ ఆయుధం అయితే సాధించడం నీ హక్కు !”</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Smooth Infinite Program Marquee -->
+    <div class="marquee-strip" aria-label="Featured Programs">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Python &amp; Java</span><span>✦</span>
+          <span>Tally &amp; MS Office</span><span>✦</span>
+          <span>Hardware &amp; Networking</span><span>✦</span>
+          <span>నవోదయ • సైనిక్ • గురుకుల</span><span>✦</span>
+          <span>R.M.S &amp; NMMS</span><span>✦</span>
+          <span>Spoken English</span><span>✦</span>
+          <span>CC Camera Study Hall &amp; Hostel</span><span>✦</span>
+          <span>Special Tuitions: SSC, Inter, Diploma, B.Tech</span><span>✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Python &amp; Java</span><span>✦</span>
+          <span>Tally &amp; MS Office</span><span>✦</span>
+          <span>Hardware &amp; Networking</span><span>✦</span>
+          <span>నవోదయ • సైనిక్ • గురుకుల</span><span>✦</span>
+          <span>R.M.S &amp; NMMS</span><span>✦</span>
+          <span>Spoken English</span><span>✦</span>
+          <span>CC Camera Study Hall &amp; Hostel</span><span>✦</span>
+          <span>Special Tuitions: SSC, Inter, Diploma, B.Tech</span><span>✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Us & Founder Leadership -->
+    <section class="section section--about" id="about">
+      <div class="container">
+        <div class="about-shell reveal">
+          <aside class="founder-card">
+            <div class="founder-portrait-wrap">
+              <div class="founder-portrait-ring" aria-hidden="true"></div>
+              <img src="assets/founder-k-narasappa.jpg" alt="K. Narasappa, M.Tech — Founder and Director of Netaji Institute of Computer Education and NICE Academy" class="founder-portrait" width="310" height="382" />
+              <span class="founder-degree-badge">M.Tech</span>
+            </div>
+
+            <div class="founder-meta">
+              <span class="founder-role" data-i18n="founder_role">Founder &amp; Director</span>
+              <h3 class="founder-name">K. Narasappa, <span class="founder-deg">M.Tech</span></h3>
+              <p class="founder-org" data-i18n="founder_org">Netaji Institute of Computer Education &amp; NICE Academy</p>
+            </div>
+          </aside>
+
+          <div class="about-content">
+            <span class="section-kicker" data-i18n="about_kicker">About Us &amp; Leadership</span>
+            <h2 class="section-title about-title" data-i18n="about_title">Driven by Academic Purpose &amp; Technical Excellence</h2>
+            <p class="about-lead" data-i18n="about_lead">
+              Founded by <strong>K. Narasappa, M.Tech</strong>, Netaji Institute of Computer Education (an ISO 9001:2015 Certified Organization) and NICE Academy – Study Hall stand as Adoni's unified hub for practical technology skills and disciplined academic growth.
+            </p>
+            <p class="about-body" data-i18n="about_body">
+              Guided by the motto <em>“Future Redefined &bull; Happy Learning Center”</em>, our mission is to make quality computer education, Navodaya, Sainik &amp; Gurukula entrance coaching, special backlog tuitions, and CCTV-monitored study hall facilities affordable and accessible for every student.
+            </p>
+
+            <blockquote class="founder-quote">
+              <p data-i18n="about_quote">“మీ చదువు మరియు మీ స్కిల్స్‌ను మరింత మెరుగు పరచడం ‘మా బాధ్యత’” — Enhancing your education and skills is our responsibility.</p>
+            </blockquote>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">🏅</span>
+                <div>
+                  <strong data-i18n="pillar_1_t">ISO 9001:2015 Quality</strong>
+                  <span data-i18n="pillar_1_d">Certified IT &amp; Hardware training</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">🎯</span>
+                <div>
+                  <strong data-i18n="pillar_2_t">Mentorship First</strong>
+                  <span data-i18n="pillar_2_d">Free career guidance for all</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">🏆</span>
+                <div>
+                  <strong data-i18n="pillar_3_t">Merit Culture</strong>
+                  <span data-i18n="pillar_3_d">Weekly Sunday Talent Tests</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <button type="button" class="btn btn--glow" data-open-modal="Career Guidance & Admission (Founder Desk)">
+                <span data-i18n="about_cta">Meet Us / Free Career Guidance</span>
+              </button>
+              <a href="tel:9963703868" class="btn btn--outline">📞 9963703868</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Courses & Coaching Explorer -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="programs_kicker">Explore Curriculum</span>
+          <h2 class="section-title" data-i18n="programs_title">Job-Ready IT &amp; Academic Programs</h2>
+          <p class="section-subtitle" data-i18n="programs_sub">
+            From ISO-certified software &amp; hardware diplomas at Netaji Institute to competitive school coaching and foundation classes at NICE Academy.
+          </p>
+        </div>
+
+        <!-- Filter Tabs + Live Search -->
+        <div class="catalog-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Course Categories" id="categoryTabs">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-category="all" data-i18n="tab_all">All Programs</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="software" data-i18n="tab_software">Software</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="hardware" data-i18n="tab_hardware">Hardware</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="academy" data-i18n="tab_academy">Entrance &amp; Foundation</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="skills" data-i18n="tab_skills">Skills &amp; Tuitions</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="courseSearch" placeholder="Search Python, Navodaya, Tally, B.Tech..." aria-label="Search courses" />
+          </div>
+        </div>
+
+        <!-- Dynamic Grid populated by script.js -->
+        <div class="courses-grid" id="coursesGrid" aria-live="polite"></div>
+        <div class="empty-state" id="coursesEmpty" hidden>
+          <p data-i18n="no_courses">No courses matched your search. Try clearing the search filter.</p>
+          <button type="button" class="btn btn--outline btn--sm" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Netaji Talent Test Stage -->
+    <section class="section section--stage" id="talent-test">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-kicker section-kicker--gold" data-i18n="talent_kicker">Weekly Scholarship &amp; Merit Challenge</span>
+          <h2 class="section-title" data-i18n="talent_title">Netaji Talent Test with Prize Money</h2>
+          <p class="section-subtitle" data-i18n="talent_sub">
+            Organized under the auspices of NICE Academy every Sunday from 10:00 AM to 1:00 PM. Choose a class tier to inspect syllabus, cash prize, and registration fee.
+          </p>
+        </div>
+
+        <!-- Interactive Tier Selector -->
+        <div class="talent-layout reveal">
+          <div class="tier-selector" role="tablist" aria-label="Talent Test Class Tiers" id="tierTabs">
+            <button type="button" class="tier-btn is-active" data-tier="tier1" role="tab" aria-selected="true">
+              <span class="tier-btn__badge">Tier 01</span>
+              <span class="tier-btn__class">Up to 2nd Class</span>
+              <span class="tier-btn__prize">🏆 Prize: ₹500/-</span>
+            </button>
+            <button type="button" class="tier-btn" data-tier="tier2" role="tab" aria-selected="false">
+              <span class="tier-btn__badge">Tier 02</span>
+              <span class="tier-btn__class">3rd to 5th Class</span>
+              <span class="tier-btn__prize">🏆 Prize: ₹1,000/-</span>
+            </button>
+            <button type="button" class="tier-btn" data-tier="tier3" role="tab" aria-selected="false">
+              <span class="tier-btn__badge">Tier 03</span>
+              <span class="tier-btn__class">6th to 10th Class</span>
+              <span class="tier-btn__prize">🏆 Prize: ₹1,500/-</span>
+            </button>
+            <button type="button" class="tier-btn" data-tier="tier4" role="tab" aria-selected="false">
+              <span class="tier-btn__badge">Tier 04</span>
+              <span class="tier-btn__class">Inter &amp; Above</span>
+              <span class="tier-btn__prize">🏆 Prize: ₹2,000/-</span>
+            </button>
+          </div>
+
+          <div class="tier-detail-card" id="tierDetailCard" aria-live="polite">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <!-- Motivational Telugu Cards -->
+        <div class="motto-grid reveal">
+          <div class="motto-card">
+            <p class="motto-card__te">“నీవు బెస్ట్ స్టూడెంట్ అయితే రా..! కదలిరా..!! టాలెంట్ టెస్ట్ వ్రాసి ప్రైజ్ మనీ గెలుచుకో !!!”</p>
+            <p class="motto-card__en">If you're the best student, step forward! Write the Talent Test and win cash prize money.</p>
+          </div>
+          <div class="motto-card">
+            <p class="motto-card__te">“మీ చదువు మరియు మీ స్కిల్స్‌ను మరింత మెరుగు పరచడం ‘మా బాధ్యత’”</p>
+            <p class="motto-card__en">Enhancing your education and sharpening your skills is our responsibility — NICE Academy awaits you!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid: Study Hall, Special Tuitions & Why Choose Us -->
+    <section class="section" id="study-hall">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="hall_kicker">Campus Advantage</span>
+          <h2 class="section-title" data-i18n="hall_title">Study Hall, Hostel &amp; Special Academic Support</h2>
+          <p class="section-subtitle" data-i18n="hall_desc">
+            A disciplined ecosystem built for focus — combining 24/7 CCTV surveillance, hostel accommodation, backlog recovery tuitions, and ISO-certified teaching standards.
+          </p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <!-- Bento Card 1: CCTV Study Hall & Hostel (Featured Dark Card) -->
+          <article class="bento-card bento-card--featured">
+            <div class="bento-icon-badge">📹</div>
+            <span class="bento-tag">24/7 Monitored</span>
+            <h3 data-i18n="hall_f1_t">CC Camera Control Study Hall</h3>
+            <p data-i18n="hall_f1_d">Silent, distraction-free study hall under continuous CCTV supervision for maximum concentration.</p>
+            <div class="bento-subbox">
+              <span>🏠</span>
+              <div>
+                <strong data-i18n="hall_f2_t">Hostel Facility Available</strong>
+                <small data-i18n="hall_f2_d">Safe residential accommodation paired with supervised daily study hours.</small>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento Card 2: Special Tuitions for Failed Subjects -->
+          <article class="bento-card bento-card--crimson">
+            <div class="bento-icon-badge">⚡</div>
+            <span class="bento-tag" data-i18n="special_pill">Academic Recovery</span>
+            <h3 data-i18n="special_title">Special Tuitions for Failed Subjects</h3>
+            <p data-i18n="special_desc">Concept-focused personal coaching to clear backlogs and pass confidently.</p>
+            <div class="stream-chips">
+              <span>SSC</span>
+              <span>INTER</span>
+              <span>DIPLOMA</span>
+              <span>B.Tech</span>
+            </div>
+            <button type="button" class="btn btn--gold btn--sm shimmer-btn" data-open-modal="Special Tuitions (SSC / Inter / Diploma / B.Tech)" data-i18n="special_cta">
+              Book Demo Class
+            </button>
+          </article>
+
+          <!-- Bento Card 3: Free Career Guidance -->
+          <article class="bento-card">
+            <div class="bento-icon-badge">🧭</div>
+            <h3 data-i18n="hall_f3_t">Free Career Guidance</h3>
+            <p data-i18n="hall_f3_d">One-on-one academic &amp; IT career counseling for school, intermediate, and degree students.</p>
+          </article>
+
+          <!-- Bento Card 4: Quality & Faculty -->
+          <article class="bento-card">
+            <div class="bento-icon-badge">🎓</div>
+            <h3 data-i18n="adv_1_t">Quality Training &amp; Expert Faculty</h3>
+            <p data-i18n="adv_1_d">ISO 9001:2015 certified practical instruction delivered by experienced IT and academic mentors.</p>
+          </article>
+
+          <!-- Bento Card 5: Affordable & Flexible -->
+          <article class="bento-card bento-card--wide">
+            <div class="bento-split">
+              <div>
+                <h3 data-i18n="adv_3_t">Affordable Fee &amp; Teaching Materials</h3>
+                <p data-i18n="adv_3_d">Accessible fee structure for every family with structured notes, lab manuals, and Sunday practice papers included.</p>
+              </div>
+              <div class="bento-pill-list">
+                <span>✓ <em data-i18n="adv_5_t">Flexible Timings</em></span>
+                <span>✓ <em data-i18n="adv_4_t">Teaching Materials</em></span>
+                <span>✓ <em data-i18n="adv_2_t">Expert Faculty</em></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campuses & Contact Section -->
+    <section class="section section--dark" id="campuses">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-kicker section-kicker--gold" data-i18n="campuses_kicker">Visit Us in Adoni</span>
+          <h2 class="section-title" data-i18n="campuses_title">Our Campuses &amp; Direct Contact</h2>
+          <p class="section-subtitle" data-i18n="campuses_sub">
+            Walk in for admissions, demo classes, or Sunday Talent Test registration at either of our Adoni centers.
+          </p>
+        </div>
+
+        <div class="campuses-grid reveal">
+          <!-- Campus 1 -->
+          <article class="campus-card">
+            <div class="campus-card__head">
+              <img src="assets/sarva-logo.png" alt="Sarva IT Logo" class="campus-logo" width="48" height="48" />
+              <div>
+                <div class="campus-card__tag">Campus 01 &bull; Computer Institute &amp; Talent Test</div>
+                <h3>Netaji Institute of Computer Education</h3>
+              </div>
+            </div>
+            <p class="campus-card__address">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>#1-4/23, Ramayya Complex, Aspari Road, ADONI.</span>
+            </p>
+            <div class="campus-card__phones">
+              <a href="tel:9963703868" class="phone-chip">📞 9963703868</a>
+              <a href="tel:9494600378" class="phone-chip">📞 9494600378</a>
+            </div>
+            <div class="campus-card__actions">
+              <button type="button" class="btn btn--gold btn--sm shimmer-btn" data-open-modal="Visit Ramayya Complex Campus">Enquire Here</button>
+              <a href="https://wa.me/919963703868?text=Hello%20Netaji%20Institute%2C%20I%20would%20like%20details%20about%20courses%20and%20admissions." target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Campus 2 -->
+          <article class="campus-card">
+            <div class="campus-card__head">
+              <img src="assets/nice-logo.png" alt="NICE Academy Logo" class="campus-logo" width="48" height="48" />
+              <div>
+                <div class="campus-card__tag">Campus 02 &bull; Academy &amp; Study Hall</div>
+                <h3>NICE Academy – Study Hall</h3>
+              </div>
+            </div>
+            <p class="campus-card__address">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>#1-124-2, Sri Sugureswara Complex, Near Chekuri Convention, Aspari Main Road, ADONI.</span>
+            </p>
+            <div class="campus-card__phones">
+              <a href="tel:9963703868" class="phone-chip">📞 9963703868</a>
+              <a href="tel:8331003868" class="phone-chip">📞 8331003868</a>
+            </div>
+            <div class="campus-card__actions">
+              <button type="button" class="btn btn--gold btn--sm shimmer-btn" data-open-modal="Visit NICE Academy Study Hall">Book Study Seat</button>
+              <a href="https://wa.me/918331003868?text=Hello%20NICE%20Academy%2C%20I%20would%20like%20details%20about%20Study%20Hall%20and%20Tuitions." target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand-wrap">
+        <img src="assets/nice-logo.png" alt="NICE Logo" width="40" height="40" class="footer__logo" />
+        <img src="assets/iso-badge.png" alt="ISO 9001:2015 Certified" width="40" height="40" class="footer__logo" />
+        <div>
+          <strong class="footer__brand">Netaji Institute of Computer Education &amp; NICE Academy</strong>
+          <p class="footer__note">ISO 9001 : 2015 Certified &bull; Future Redefined &bull; Adoni, A.P.</p>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a href="#about" data-i18n="nav_about">About Us</a>
+        <a href="#programs" data-i18n="nav_programs">Courses</a>
+        <a href="#talent-test" data-i18n="nav_talent">Talent Test</a>
+        <a href="#study-hall" data-i18n="nav_study_hall">Study Hall</a>
+        <a href="#campuses" data-i18n="nav_campuses">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Admission & Talent Test Modal -->
+  <div class="modal-backdrop" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+
+      <div id="modalFormState">
+        <span class="section-kicker" data-i18n="modal_kicker">Quick Registration &amp; Enquiry</span>
+        <h2 class="modal-title" id="modalTitle">Enroll or Register</h2>
+        <p class="modal-subtitle" id="modalProgramSubtitle">Fill in your details for instant WhatsApp pass generation.</p>
+
+        <form id="inquiryForm" class="inquiry-form" novalidate>
+          <div class="form-group">
+            <label for="studentName">Student Name *</label>
+            <input type="text" id="studentName" name="studentName" required placeholder="Enter full name" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="studentPhone">Mobile Number *</label>
+              <input type="tel" id="studentPhone" name="studentPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" />
+            </div>
+            <div class="form-group">
+              <label for="studentClass">Class / Qualification</label>
+              <select id="studentClass" name="studentClass">
+                <option value="Up to 2nd Class">Up to 2nd Class</option>
+                <option value="3rd to 5th Class">3rd to 5th Class</option>
+                <option value="6th to 10th Class" selected>6th to 10th Class</option>
+                <option value="Inter & Above">Inter / Diploma / B.Tech</option>
+                <option value="Job Seeker / Kids">Computer Course / Spoken English</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="programInterest">Selected Program / Test *</label>
+            <input type="text" id="programInterest" name="programInterest" required />
+          </div>
+
+          <div class="form-group">
+            <label for="campusChoice">Preferred Campus</label>
+            <select id="campusChoice" name="campusChoice">
+              <option value="Ramayya Complex, Aspari Road">Ramayya Complex (Computer &amp; Talent Test)</option>
+              <option value="Sri Sugureswara Complex, Aspari Main Road">Sri Sugureswara Complex (NICE Academy &amp; Study Hall)</option>
+            </select>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--glow btn--full">Submit &amp; Generate Pass</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Confirmation / Printable Slip State -->
+      <div id="modalSuccessState" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h2 class="modal-title">Enquiry Recorded!</h2>
+        <p class="modal-subtitle">Your reference slip is ready. Send it via WhatsApp or call us directly to confirm.</p>
+
+        <div class="pass-card" id="passSummary"></div>
+
+        <div class="form-actions form-actions--split">
+          <a id="whatsappSendBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--gold">Send on WhatsApp</a>
+          <button type="button" class="btn btn--outline" id="newEnquiryBtn">Submit Another</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Mobile Dock -->
+  <div class="mobile-dock" aria-label="Quick contact actions">
+    <a href="tel:9963703868" class="mobile-dock__btn mobile-dock__btn--call">📞 Call 9963703868</a>
+    <button type="button" class="mobile-dock__btn mobile-dock__btn--enroll" data-open-modal="General Admission">✨ Enroll / Test</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
