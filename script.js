@@ -3,168 +3,7 @@
  * Interactive & Animated UI Controller
  */
 
-const COURSES = [
-  {
-    id: "basic-computers",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "💻",
-    title: "Basic Computers",
-    teTitle: "బేసిక్ కంప్యూటర్స్",
-    desc: "Essential computer fundamentals, Windows, typing mastery, and internet skills for beginners.",
-    meta: "Practical Lab"
-  },
-  {
-    id: "ms-office",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "📊",
-    title: "MS Office",
-    teTitle: "ఎం.ఎస్ ఆఫీస్",
-    desc: "Office productivity training covering MS Word, Excel formulas, PowerPoint & documentation.",
-    meta: "Job-Ready Skill"
-  },
-  {
-    id: "c-cpp",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "⚙️",
-    title: "C & C++",
-    teTitle: "సి & సి++ ప్రోగ్రామింగ్",
-    desc: "Strong programming foundation covering logic building, pointers, OOP concepts & college prep.",
-    meta: "Core Coding"
-  },
-  {
-    id: "java",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "☕",
-    title: "Java",
-    teTitle: "జావా",
-    desc: "Core & object-oriented Java programming for B.Tech, Degree students & aspiring developers.",
-    meta: "Hands-On Labs"
-  },
-  {
-    id: "python",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "🐍",
-    title: "Python",
-    teTitle: "పైథాన్",
-    desc: "Modern Python programming covering syntax, data structures, problem solving & automation.",
-    meta: "High Demand"
-  },
-  {
-    id: "tally",
-    category: "software",
-    categoryLabel: "Software",
-    icon: "🧾",
-    title: "Tally",
-    teTitle: "ట్యాలీ (అకౌంటింగ్)",
-    desc: "Practical computerized accounting, GST billing, inventory & business ledger workflows.",
-    meta: "Commerce Track"
-  },
-  {
-    id: "dch",
-    category: "hardware",
-    categoryLabel: "Hardware",
-    icon: "🔧",
-    title: "Diploma in Computer Hardware",
-    teTitle: "డిప్లొమా ఇన్ కంప్యూటర్ హార్డ్‌వేర్",
-    desc: "PC assembly, motherboard diagnostics, OS installation & peripheral troubleshooting.",
-    meta: "ISO Diploma"
-  },
-  {
-    id: "dcn",
-    category: "hardware",
-    categoryLabel: "Hardware",
-    icon: "🌐",
-    title: "Diploma in Computer Networking",
-    teTitle: "డిప్లొమా ఇన్ కంప్యూటర్ నెట్‌వర్కింగ్",
-    desc: "LAN/WAN setup, routers, switching, IP addressing, cabling & network security essentials.",
-    meta: "Live Lab"
-  },
-  {
-    id: "adch",
-    category: "hardware",
-    categoryLabel: "Hardware",
-    icon: "🖥️",
-    title: "Advanced Diploma in Computer Hardware",
-    teTitle: "అడ్వాన్స్‌డ్ డిప్లొమా ఇన్ హార్డ్‌వేర్",
-    desc: "Comprehensive hardware engineering, laptop servicing & enterprise maintenance.",
-    meta: "Career Track"
-  },
-  {
-    id: "navodaya-sainik",
-    category: "academy",
-    categoryLabel: "Entrance",
-    icon: "🎯",
-    title: "Navodaya, Sainik & Gurukula",
-    teTitle: "నవోదయ • సైనిక్ • గురుకుల",
-    desc: "Targeted entrance coaching for JNVST, AISSEE Sainik Schools & Gurukula residential admissions.",
-    meta: "Weekly Mock Tests"
-  },
-  {
-    id: "rms-nmms",
-    category: "academy",
-    categoryLabel: "Entrance",
-    icon: "🏅",
-    title: "R.M.S & NMMS Coaching",
-    teTitle: "ఆర్.ఎం.ఎస్ & ఎన్.ఎం.ఎం.ఎస్",
-    desc: "Structured preparation for Rashtriya Military Schools (RMS) & NMMS scholarship exams.",
-    meta: "Merit Prep"
-  },
-  {
-    id: "maths-science-foundation",
-    category: "academy",
-    categoryLabel: "Foundation",
-    icon: "📐",
-    title: "Maths, Science & Foundation Classes",
-    teTitle: "మ్యాథ్స్ • సైన్స్ • ఫౌండేషన్ క్లాసెస్",
-    desc: "Conceptual mastery in Mathematics, Physics & Chemistry with IIT-level foundation.",
-    meta: "Classes 1 to 10"
-  },
-  {
-    id: "school-tuitions",
-    category: "academy",
-    categoryLabel: "Academy",
-    icon: "📖",
-    title: "Daily Academic Tuitions",
-    teTitle: "ట్యూషన్స్ (అన్ని తరగతులు)",
-    desc: "Guided homework support, concept revision & personal attention in a disciplined setting.",
-    meta: "Flexible Batches"
-  },
-  {
-    id: "spoken-english",
-    category: "skills",
-    categoryLabel: "Soft Skills",
-    icon: "🗣️",
-    title: "Spoken English",
-    teTitle: "స్పోకన్ ఇంగ్లీష్",
-    desc: "Fluency building, grammar confidence, vocabulary & real-world communication skills.",
-    meta: "Interactive"
-  },
-  {
-    id: "computer-funda-kids",
-    category: "skills",
-    categoryLabel: "For Kids",
-    icon: "🚀",
-    title: "Computer Funda (For Kids)",
-    teTitle: "కంప్యూటర్ ఫండా (చిన్నారులకు)",
-    desc: "Fun, child-friendly computer literacy designed to spark early tech curiosity.",
-    meta: "Kids Program"
-  },
-  {
-    id: "special-tuitions",
-    category: "skills",
-    categoryLabel: "Special Tuitions",
-    icon: "⚡",
-    title: "Special Tuitions (Failed Subjects)",
-    teTitle: "స్పెషల్ ట్యూషన్స్: SSC, Inter, Diploma, B.Tech",
-    desc: "Dedicated backlog clearance coaching for SSC, Intermediate, Diploma & B.Tech subjects.",
-    meta: "Focused Prep"
-  }
-];
+const COURSES = window.NETAJI_COURSES || [];
 
 const TALENT_TIERS = {
   tier1: {
@@ -285,7 +124,11 @@ const TRANSLATIONS = {
     campuses_kicker: "Visit Us in Adoni",
     campuses_title: "Our Campuses & Direct Contact",
     campuses_sub: "Walk in for admissions, demo classes, or Sunday Talent Test registration at either of our Adoni centers.",
-    modal_kicker: "Quick Registration & Enquiry"
+    modal_kicker: "Quick Registration & Enquiry",
+    syllabus_kicker: "Structured Curriculum",
+    syllabus_heading: "Main Topics & Sub-Topics",
+    btn_close: "Close",
+    btn_enroll_course: "Enroll in This Course"
   },
   te: {
     topbar_iso: "ISO 9001:2015 గుర్తింపు పొందిన సంస్థ • ఆదోని",
@@ -362,7 +205,11 @@ const TRANSLATIONS = {
     campuses_kicker: "ఆదోనిలోని మా కేంద్రాలు",
     campuses_title: "మా బ్రాంచ్‌లు & సంప్రదింపు వివరాలు",
     campuses_sub: "అడ్మిషన్లు, డెమో క్లాసులు లేదా ఆదివారం టాలెంట్ టెస్ట్ రిజిస్ట్రేషన్ కోసం నేరుగా విచ్చేయండి.",
-    modal_kicker: "త్వరిత రిజిస్ట్రేషన్ & ఎంక్వైరీ"
+    modal_kicker: "త్వరిత రిజిస్ట్రేషన్ & ఎంక్వైరీ",
+    syllabus_kicker: "కోర్సు సిలబస్ వివరాలు",
+    syllabus_heading: "ప్రధాన అంశాలు & ఉప అంశాలు",
+    btn_close: "మూసివేయండి",
+    btn_enroll_course: "ఈ కోర్సులో చేరండి"
   }
 };
 
@@ -398,6 +245,21 @@ const formError = document.getElementById("formError");
 const passSummary = document.getElementById("passSummary");
 const whatsappSendBtn = document.getElementById("whatsappSendBtn");
 const newEnquiryBtn = document.getElementById("newEnquiryBtn");
+
+// Course Details & Accordion Modal DOM
+const courseModal = document.getElementById("courseModal");
+const closeCourseModalBtn = document.getElementById("closeCourseModalBtn");
+const courseModalCloseFooterBtn = document.getElementById("courseModalCloseFooterBtn");
+const courseModalIcon = document.getElementById("courseModalIcon");
+const courseModalCat = document.getElementById("courseModalCat");
+const courseModalMeta = document.getElementById("courseModalMeta");
+const courseModalTitle = document.getElementById("courseModalTitle");
+const courseModalTe = document.getElementById("courseModalTe");
+const courseModalDesc = document.getElementById("courseModalDesc");
+const courseAccordion = document.getElementById("courseAccordion");
+const toggleAllTopicsBtn = document.getElementById("toggleAllTopicsBtn");
+const courseModalEnrollBtn = document.getElementById("courseModalEnrollBtn");
+let activeCourseForModal = null;
 
 /**
  * Live Countdown to next Sunday 10:00 AM
@@ -489,7 +351,7 @@ function renderCourses() {
   coursesGrid.innerHTML = filtered
     .map(
       (course, idx) => `
-      <article class="course-card" style="animation-delay: ${Math.min(idx * 45, 360)}ms">
+      <article class="course-card" data-course-url="course-details.html?course=${encodeURIComponent(course.id)}" tabindex="0" role="link" aria-label="${course.title} — Open course details page" style="animation-delay: ${Math.min(idx * 45, 360)}ms">
         <div>
           <div class="course-card__top">
             <div class="course-icon" aria-hidden="true">${course.icon}</div>
@@ -498,11 +360,14 @@ function renderCourses() {
           <h3 class="course-card__title">${course.title}</h3>
           <p class="course-card__te">${course.teTitle}</p>
           <p class="course-card__desc">${course.desc}</p>
+          <div class="course-duration-pill">⏱️ ${course.minDuration} – ${course.maxDuration}</div>
         </div>
         <div class="course-card__footer">
-          <span class="course-meta">✦ ${course.meta}</span>
+          <a href="course-details.html?course=${encodeURIComponent(course.id)}" class="btn-syllabus">
+            ${currentLang === "te" ? "పూర్తి వివరాలు" : "View Details"}
+          </a>
           <button type="button" class="btn-link" data-open-modal="${course.title}">
-            ${currentLang === "te" ? "వివరాలు →" : "Enquire Now →"}
+            ${currentLang === "te" ? "చేరండి →" : "Enquire →"}
           </button>
         </div>
       </article>
@@ -598,17 +463,157 @@ function closeInquiryModal() {
   document.body.style.overflow = "";
 }
 
+/**
+ * Course Details & Accordion Modal
+ */
+function updateToggleAllLabel() {
+  const items = [...courseAccordion.querySelectorAll(".accordion-item")];
+  const allOpen = items.length > 0 && items.every((item) => item.classList.contains("is-open"));
+  if (currentLang === "te") {
+    toggleAllTopicsBtn.textContent = allOpen ? "అన్నీ మూసివేయండి" : "అన్నీ తెరవండి";
+  } else {
+    toggleAllTopicsBtn.textContent = allOpen ? "Collapse All" : "Expand All";
+  }
+}
+
+function renderCourseAccordion(syllabus) {
+  courseAccordion.innerHTML = syllabus
+    .map((unit, idx) => {
+      const isOpen = idx === 0;
+      const num = String(idx + 1).padStart(2, "0");
+      const countText = currentLang === "te"
+        ? `${unit.subtopics.length} ఉప అంశాలు`
+        : `${unit.subtopics.length} sub-topics`;
+
+      return `
+        <div class="accordion-item ${isOpen ? "is-open" : ""}">
+          <button type="button" class="accordion-trigger" aria-expanded="${isOpen}">
+            <span class="accordion-trigger__left">
+              <span class="accordion-num">${num}</span>
+              <span class="accordion-topic-wrap">
+                <span class="accordion-topic">${escapeHtml(unit.topic)}</span>
+                <span class="accordion-count">${countText}</span>
+              </span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" ${isOpen ? "" : "hidden"}>
+            <ul class="subtopic-list">
+              ${unit.subtopics
+                .map(
+                  (sub) => `<li><span class="subtopic-dot" aria-hidden="true"></span><span>${escapeHtml(sub)}</span></li>`
+                )
+                .join("")}
+            </ul>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
+  updateToggleAllLabel();
+}
+
+function openCourseModal(courseId) {
+  const course = COURSES.find((item) => item.id === courseId);
+  if (!course) return;
+  activeCourseForModal = course;
+
+  courseModalIcon.textContent = course.icon;
+  courseModalCat.textContent = course.categoryLabel;
+  courseModalMeta.textContent = `✦ ${course.meta}`;
+  courseModalTitle.textContent = course.title;
+  courseModalTe.textContent = course.teTitle;
+  courseModalDesc.textContent = course.desc;
+
+  renderCourseAccordion(course.syllabus || []);
+
+  courseModal.hidden = false;
+  document.body.style.overflow = "hidden";
+  setTimeout(() => {
+    closeCourseModalBtn.focus();
+  }, 50);
+}
+
+function closeCourseModal() {
+  courseModal.hidden = true;
+  document.body.style.overflow = "";
+}
+
 // Event Listeners
 document.addEventListener("click", (e) => {
-  const trigger = e.target.closest("[data-open-modal]");
-  if (trigger) {
-    const program = trigger.getAttribute("data-open-modal");
+  const modalTrigger = e.target.closest("[data-open-modal]");
+  if (modalTrigger) {
+    e.stopPropagation();
+    const program = modalTrigger.getAttribute("data-open-modal");
     if (!mobileDrawer.hidden) {
       mobileDrawer.hidden = true;
       menuToggle.setAttribute("aria-expanded", "false");
     }
+    if (!courseModal.hidden) {
+      closeCourseModal();
+    }
     openInquiryModal(program);
+    return;
   }
+
+  const courseCardTrigger = e.target.closest("[data-course-url]");
+  if (courseCardTrigger && !e.target.closest("a, button")) {
+    window.location.href = courseCardTrigger.getAttribute("data-course-url");
+  }
+});
+
+coursesGrid.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === " ") {
+    const card = e.target.closest("[data-course-url]");
+    if (card && !e.target.closest("[data-open-modal]")) {
+      e.preventDefault();
+      window.location.href = card.getAttribute("data-course-url");
+    }
+  }
+});
+
+courseAccordion.addEventListener("click", (e) => {
+  const trigger = e.target.closest(".accordion-trigger");
+  if (!trigger) return;
+  const item = trigger.closest(".accordion-item");
+  const panel = item.querySelector(".accordion-panel");
+  const isOpen = item.classList.contains("is-open");
+
+  item.classList.toggle("is-open", !isOpen);
+  trigger.setAttribute("aria-expanded", String(!isOpen));
+  panel.hidden = isOpen;
+  updateToggleAllLabel();
+});
+
+toggleAllTopicsBtn.addEventListener("click", () => {
+  const items = [...courseAccordion.querySelectorAll(".accordion-item")];
+  const allOpen = items.every((item) => item.classList.contains("is-open"));
+  const nextOpen = !allOpen;
+
+  items.forEach((item) => {
+    const trigger = item.querySelector(".accordion-trigger");
+    const panel = item.querySelector(".accordion-panel");
+    item.classList.toggle("is-open", nextOpen);
+    trigger.setAttribute("aria-expanded", String(nextOpen));
+    panel.hidden = !nextOpen;
+  });
+
+  updateToggleAllLabel();
+});
+
+courseModalEnrollBtn.addEventListener("click", () => {
+  const title = activeCourseForModal ? activeCourseForModal.title : "Course Admission";
+  closeCourseModal();
+  openInquiryModal(title);
+});
+
+closeCourseModalBtn.addEventListener("click", closeCourseModal);
+courseModalCloseFooterBtn.addEventListener("click", closeCourseModal);
+courseModal.addEventListener("click", (e) => {
+  if (e.target === courseModal) closeCourseModal();
 });
 
 categoryTabs.addEventListener("click", (e) => {
@@ -680,8 +685,9 @@ inquiryModal.addEventListener("click", (e) => {
   if (e.target === inquiryModal) closeInquiryModal();
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !inquiryModal.hidden) {
-    closeInquiryModal();
+  if (e.key === "Escape") {
+    if (!inquiryModal.hidden) closeInquiryModal();
+    if (!courseModal.hidden) closeCourseModal();
   }
 });
 
