@@ -7,6 +7,7 @@ const DETAIL_TRANSLATIONS = {
   en: {
     topbar_iso: "ISO 9001:2015 Certified • Adoni",
     nav_about: "About Us",
+    nav_gallery: "Gallery",
     nav_programs: "All Courses",
     nav_talent: "Talent Test",
     nav_campuses: "Campuses",
@@ -37,6 +38,7 @@ const DETAIL_TRANSLATIONS = {
   te: {
     topbar_iso: "ISO 9001:2015 గుర్తింపు పొందిన సంస్థ • ఆదోని",
     nav_about: "మా గురించి",
+    nav_gallery: "గ్యాలరీ",
     nav_programs: "అన్ని కోర్సులు",
     nav_talent: "టాలెంట్ టెస్ట్",
     nav_campuses: "చిరునామా",

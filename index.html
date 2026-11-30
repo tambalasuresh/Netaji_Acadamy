@@ -141,6 +141,7 @@
 
       <nav class="nav-desktop" aria-label="Main navigation">
         <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Gallery</a>
         <a href="#programs" class="nav-link" data-i18n="nav_programs">Courses</a>
         <a href="#talent-test" class="nav-link" data-i18n="nav_talent">Talent Test</a>
         <a href="#study-hall" class="nav-link" data-i18n="nav_study_hall">Study Hall</a>
@@ -169,6 +170,7 @@
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <div class="container mobile-drawer__inner">
         <a href="#about" class="mobile-link" data-i18n="nav_about">About Us</a>
+        <a href="gallery.html" class="mobile-link" data-i18n="nav_gallery">Gallery</a>
         <a href="#programs" class="mobile-link" data-i18n="nav_programs">Courses</a>
         <a href="#talent-test" class="mobile-link" data-i18n="nav_talent">Talent Test</a>
         <a href="#study-hall" class="mobile-link" data-i18n="nav_study_hall">Study Hall</a>
@@ -339,7 +341,10 @@
           </aside>
 
           <div class="about-content">
-            <span class="section-kicker" data-i18n="about_kicker">About Us &amp; Leadership</span>
+            <div class="about-brand-chip">
+              <img src="assets/nice-logo.png" alt="NICE Emblem" width="28" height="28" />
+              <span class="section-kicker" style="margin-bottom: 0;" data-i18n="about_kicker">About Us &amp; Leadership</span>
+            </div>
             <h2 class="section-title about-title" data-i18n="about_title">Driven by Academic Purpose &amp; Technical Excellence</h2>
             <p class="about-lead" data-i18n="about_lead">
               Founded by <strong>K. Narasappa, M.Tech</strong>, Netaji Institute of Computer Education (an ISO 9001:2015 Certified Organization) and NICE Academy – Study Hall stand as Adoni's unified hub for practical technology skills and disciplined academic growth.
@@ -569,7 +574,10 @@
           <!-- Campus 1 -->
           <article class="campus-card">
             <div class="campus-card__head">
-              <img src="assets/sarva-logo.png" alt="Sarva IT Logo" class="campus-logo" width="48" height="48" />
+              <div class="campus-logos-dual">
+                <img src="assets/nice-logo.png" alt="Netaji Institute NICE Logo" class="campus-logo" width="48" height="48" />
+                <img src="assets/sarva-logo.png" alt="Sarva IT Logo" class="campus-logo campus-logo--sm" width="34" height="34" />
+              </div>
               <div>
                 <div class="campus-card__tag">Campus 01 &bull; Computer Institute &amp; Talent Test</div>
                 <h3>Netaji Institute of Computer Education</h3>
@@ -629,6 +637,7 @@
       </div>
       <div class="footer__links">
         <a href="#about" data-i18n="nav_about">About Us</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
         <a href="#programs" data-i18n="nav_programs">Courses</a>
         <a href="#talent-test" data-i18n="nav_talent">Talent Test</a>
         <a href="#study-hall" data-i18n="nav_study_hall">Study Hall</a>
@@ -678,8 +687,13 @@
       <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
 
       <div id="modalFormState">
-        <span class="section-kicker" data-i18n="modal_kicker">Quick Registration &amp; Enquiry</span>
-        <h2 class="modal-title" id="modalTitle">Enroll or Register</h2>
+        <div class="modal-brand-head">
+          <img src="assets/nice-logo.png" alt="NICE Logo" width="38" height="38" />
+          <div>
+            <span class="section-kicker" style="margin-bottom: 0;" data-i18n="modal_kicker">Quick Registration &amp; Enquiry</span>
+            <h2 class="modal-title" id="modalTitle">Enroll or Register</h2>
+          </div>
+        </div>
         <p class="modal-subtitle" id="modalProgramSubtitle">Fill in your details for instant WhatsApp pass generation.</p>
 
         <form id="inquiryForm" class="inquiry-form" novalidate>
