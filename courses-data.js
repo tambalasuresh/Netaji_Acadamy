@@ -337,70 +337,71 @@ window.NETAJI_COURSES = [
     category: "academy",
     categoryLabel: "Entrance",
     icon: "🎯",
-    title: "Navodaya, Sainik & Gurukula",
-    teTitle: "నవోదయ • సైనిక్ • గురుకుల",
-    desc: "Targeted entrance coaching for JNVST, AISSEE Sainik Schools & Gurukula residential admissions.",
+    title: "Navodaya, Sainik, Gurukula & R.M.S",
+    teTitle: "నవోదయ • సైనిక్ • గురుకుల • R.M.S",
+    desc: "Targeted entrance coaching for JNVST Navodaya, AISSEE Sainik Schools, Gurukula & Rashtriya Military Schools (R.M.S) admissions.",
     meta: "Weekly Mock Tests",
     minDuration: "4 Months",
     maxDuration: "6 Months",
     dailySchedule: "2 – 3 Hrs / Day + Sunday Tests",
-    eligibility: "Classes 3rd to 6th Aspirants",
+    eligibility: "Classes 3rd to 8th Aspirants",
     certification: "NICE Academy Merit Tracking",
     campus: "#1-124-2, Sri Sugureswara Complex, Aspari Main Road, Adoni",
     outcomes: [
-      "Build rapid visual reasoning and mental ability accuracy",
+      "Build rapid visual reasoning, intelligence, and mental ability accuracy",
       "Master arithmetic word problems, fractions, percentages & mensuration",
-      "Practice Sainik GK, language comprehension & OMR bubbling speed",
+      "Practice Sainik & R.M.S CET English, General Knowledge & OMR speed",
       "Benchmark progress weekly through Sunday Talent & Mock Tests"
     ],
     syllabus: [
       {
-        topic: "Mental Ability & Reasoning",
-        subtopics: ["Odd Man Out & Figure Matching", "Pattern Completion & Series", "Mirror Images, Paper Folding & Embedded Figures"]
+        topic: "Mental Ability, Intelligence & Reasoning",
+        subtopics: ["Odd Man Out & Figure Matching", "Pattern Completion, Analogy & Series", "Mirror Images, Paper Folding & Embedded Figures"]
       },
       {
         topic: "Arithmetic & Quantitative Aptitude",
-        subtopics: ["Number System, LCM & HCF", "Fractions, Decimals & Percentages", "Profit/Loss, Simple Interest & Mensuration"]
+        subtopics: ["Number System, LCM & HCF", "Fractions, Decimals, Ratio & Percentages", "Profit/Loss, Simple Interest & Mensuration"]
       },
       {
-        topic: "Language, GK & OMR Practice",
-        subtopics: ["Reading Comprehension & Grammar", "Sainik General Knowledge & Science", "Weekly OMR Timed Mock Tests"]
+        topic: "Language, GK, R.M.S CET & OMR Practice",
+        subtopics: ["Reading Comprehension & English Grammar", "Sainik & R.M.S General Knowledge & Science", "Weekly OMR Timed Mock Tests & Interview Prep"]
       }
     ]
   },
   {
-    id: "rms-nmms",
+    id: "nmms-scholarship",
     category: "academy",
-    categoryLabel: "Entrance",
+    categoryLabel: "Scholarship",
+    tagVariant: "scholarship",
     icon: "🏅",
-    title: "R.M.S & NMMS Coaching",
-    teTitle: "ఆర్.ఎం.ఎస్ & ఎన్.ఎం.ఎం.ఎస్",
-    desc: "Structured preparation for Rashtriya Military Schools (RMS) & NMMS scholarship exams.",
-    meta: "Merit Prep",
+    title: "NMMS Scholarship Coaching",
+    teTitle: "ఎన్.ఎం.ఎం.ఎస్ (NMMS) స్కాలర్‌షిప్ కోచింగ్",
+    desc: "Targeted preparation for the National Means-cum-Merit Scholarship (NMMS) MAT & SAT examinations.",
+    meta: "Scholarship Exam",
     minDuration: "3 Months",
     maxDuration: "6 Months",
     dailySchedule: "2 Hrs / Day + Practice Papers",
-    eligibility: "Classes 5th to 8th Students",
-    certification: "NICE Academy Merit Prep",
+    eligibility: "Class 8th Students",
+    certification: "NICE Academy Scholarship Prep",
     campus: "#1-124-2, Sri Sugureswara Complex, Aspari Main Road, Adoni",
     outcomes: [
-      "Excel in Mental Ability Test (MAT) analogies, series & coding-decoding",
-      "Strengthen Scholastic Aptitude Test (SAT) Science, Maths & Social concepts",
-      "Solve past RMS & NMMS exam papers within strict time limits",
-      "Receive interview readiness & free career guidance"
+      "Score high in Mental Ability Test (MAT) pattern recognition, series & logic",
+      "Master Scholastic Aptitude Test (SAT) Class 7 & 8 Maths, Science & Social",
+      "Solve past NMMS state scholarship question papers within strict time limits",
+      "Improve speed and OMR accuracy to qualify for the NMMS merit scholarship"
     ],
     syllabus: [
       {
         topic: "MAT (Mental Ability Test)",
-        subtopics: ["Analogy, Classification & Coding-Decoding", "Number & Alphabet Series", "Direction Sense & Blood Relations"]
+        subtopics: ["Verbal & Non-Verbal Reasoning", "Number, Letter & Figure Series", "Analogy, Venn Diagrams & Coding-Decoding"]
       },
       {
         topic: "SAT (Scholastic Aptitude Test)",
-        subtopics: ["Class 7 & 8 Maths Concepts", "Physics, Chemistry & Biology Basics", "Social Studies & Civics Revision"]
+        subtopics: ["Class 7 & 8 Mathematics Concepts", "Physics, Chemistry & Biology Basics", "History, Geography & Civics Revision"]
       },
       {
-        topic: "RMS Exam Strategy & Interview Prep",
-        subtopics: ["English & General Awareness", "Previous Years Question Papers", "Time Management & Accuracy Drills"]
+        topic: "NMMS Scholarship Mock Drills",
+        subtopics: ["Previous Years NMMS Papers", "OMR Sheet Filling & Time Strategy", "Weekly Doubt Resolution & Progress Check"]
       }
     ]
   },

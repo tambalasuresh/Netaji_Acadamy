@@ -73,7 +73,9 @@ let activeCourse = null;
 
 const courses = window.NETAJI_COURSES || [];
 const params = new URLSearchParams(window.location.search);
-const requestedId = params.get("course") || "basic-computers";
+const rawId = params.get("course") || "basic-computers";
+const legacyMap = { "rms-nmms": "nmms-scholarship", "rms-entrance": "navodaya-sainik" };
+const requestedId = legacyMap[rawId] || rawId;
 activeCourse = courses.find((c) => c.id === requestedId) || courses[0];
 
 // DOM Refs
@@ -232,7 +234,7 @@ function renderRelatedCourses() {
         <div>
           <div class="course-card__top">
             <div class="course-icon" aria-hidden="true">${course.icon}</div>
-            <span class="course-tag course-tag--${course.category}">${course.categoryLabel}</span>
+            <span class="course-tag course-tag--${course.tagVariant || course.category}">${course.categoryLabel}</span>
           </div>
           <h3 class="course-card__title">${course.title}</h3>
           <p class="course-card__te">${course.teTitle}</p>

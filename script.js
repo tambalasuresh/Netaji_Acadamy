@@ -63,7 +63,7 @@ const TRANSLATIONS = {
     about_kicker: "About Us & Leadership",
     about_title: "Driven by Academic Purpose & Technical Excellence",
     about_lead: "Founded by <strong>K. Narasappa, M.Tech</strong>, Netaji Institute of Computer Education (an ISO 9001:2015 Certified Organization) and NICE Academy – Study Hall stand as Adoni's unified hub for practical technology skills and disciplined academic growth.",
-    about_body: "Guided by the motto <em>“Future Redefined • Happy Learning Center”</em>, our mission is to make quality computer education, Navodaya, Sainik & Gurukula entrance coaching, special backlog tuitions, and CCTV-monitored study hall facilities affordable and accessible for every student.",
+    about_body: "Guided by the motto <em>“Future Redefined • Happy Learning Center”</em>, our mission is to make quality computer education, Navodaya, Sainik, Gurukula & R.M.S entrance coaching, NMMS scholarship training, special backlog tuitions, and CCTV-monitored study hall facilities affordable and accessible for every student.",
     about_quote: "“మీ చదువు మరియు మీ స్కిల్స్‌ను మరింత మెరుగు పరచడం ‘మా బాధ్యత’” — Enhancing your education and skills is our responsibility.",
     pillar_1_t: "ISO 9001:2015 Quality",
     pillar_1_d: "Certified IT & Hardware training",
@@ -74,7 +74,7 @@ const TRANSLATIONS = {
     about_cta: "Meet Us / Free Career Guidance",
     hero_pill_2: "Future Redefined • Happy Learning Center",
     hero_title: 'Shaping Futures with <span class="text-gold-gradient">Computer Mastery</span> &amp; <span class="text-rose-gradient">Academic Excellence</span>',
-    hero_desc: "Netaji Institute of Computer Education & NICE Academy — Adoni's premier destination for Software & Hardware Diplomas, Navodaya, Sainik & Gurukula coaching, CCTV-monitored Study Hall with Hostel, and weekly Prize-Money Talent Tests.",
+    hero_desc: "Netaji Institute of Computer Education & NICE Academy — Adoni's premier destination for Software & Hardware Diplomas, Navodaya, Sainik, Gurukula & R.M.S entrance coaching, NMMS scholarship prep, CCTV-monitored Study Hall with Hostel, and weekly Prize-Money Talent Tests.",
     hero_cta_primary: "Get Free Career Guidance",
     hero_cta_secondary: "Sunday Talent Test",
     stat_1: "9001:2015 Certified",
@@ -96,7 +96,7 @@ const TRANSLATIONS = {
     tab_all: "All Programs",
     tab_software: "Software",
     tab_hardware: "Hardware",
-    tab_academy: "Entrance & Foundation",
+    tab_academy: "Entrance, Scholarship & Foundation",
     tab_skills: "Skills & Tuitions",
     no_courses: "No courses matched your search. Try clearing the search filter.",
     special_pill: "Academic Recovery",
@@ -145,7 +145,7 @@ const TRANSLATIONS = {
     about_kicker: "మా గురించి & నాయకత్వం",
     about_title: "విద్యా విలువలు & సాంకేతిక నైపుణ్యమే మా లక్ష్యం",
     about_lead: "<strong>K. నరసప్ప, M.Tech</strong> గారిచే స్థాపించబడిన నేతాజీ ఇన్‌స్టిట్యూట్ ఆఫ్ కంప్యూటర్ ఎడ్యుకేషన్ (ISO 9001:2015 గుర్తింపు పొందిన సంస్థ) మరియు నైస్ అకాడమీ – స్టడీ హాల్, ఆదోనిలో విద్యార్థుల భవిష్యత్తుకు బలమైన పునాది వేస్తున్నాయి.",
-    about_body: "<em>“ఫ్యూచర్ రీడిఫైన్డ్ • హ్యాపీ లెర్నింగ్ సెంటర్”</em> అనే లక్ష్యంతో నాణ్యమైన కంప్యూటర్ విద్య, నవోదయ, సైనిక్, గురుకుల కోచింగ్, ఫెయిల్ సబ్జెక్టులకు స్పెషల్ ట్యూషన్స్ మరియు CC కెమెరా స్టడీ హాల్ సదుపాయాలను అందరికీ అందుబాటులోకి తెచ్చాము.",
+    about_body: "<em>“ఫ్యూచర్ రీడిఫైన్డ్ • హ్యాపీ లెర్నింగ్ సెంటర్”</em> అనే లక్ష్యంతో నాణ్యమైన కంప్యూటర్ విద్య, నవోదయ, సైనిక్, గురుకుల & R.M.S ఎంట్రన్స్ కోచింగ్, NMMS స్కాలర్‌షిప్, ఫెయిల్ సబ్జెక్టులకు స్పెషల్ ట్యూషన్స్ మరియు CC కెమెరా స్టడీ హాల్ సదుపాయాలను అందరికీ అందుబాటులోకి తెచ్చాము.",
     about_quote: "“మీ చదువు మరియు మీ స్కిల్స్‌ను మరింత మెరుగు పరచడం ‘మా బాధ్యత’”",
     pillar_1_t: "ISO 9001:2015 నాణ్యత",
     pillar_1_d: "ప్రాక్టికల్ IT & హార్డ్‌వేర్ శిక్షణ",
@@ -156,7 +156,7 @@ const TRANSLATIONS = {
     about_cta: "ఉచిత కెరీర్ గైడెన్స్ పొందండి",
     hero_pill_2: "ఫ్యూచర్ రీడిఫైన్డ్ • హ్యాపీ లెర్నింగ్ సెంటర్",
     hero_title: '<span class="text-gold-gradient">కంప్యూటర్ నైపుణ్యం</span> &amp; <span class="text-rose-gradient">అకడమిక్ ప్రతిభలో</span> నమ్మకమైన మార్గదర్శి',
-    hero_desc: "నేతాజీ ఇన్‌స్టిట్యూట్ ఆఫ్ కంప్యూటర్ ఎడ్యుకేషన్ & నైస్ అకాడమీ — సాఫ్ట్‌వేర్, హార్డ్‌వేర్ డిప్లొమాలు, నవోదయ, సైనిక్, గురుకుల కోచింగ్, CC కెమెరా స్టడీ హాల్ & హాస్టల్ మరియు ప్రతి ఆదివారం ప్రైజ్ మనీ టాలెంట్ టెస్ట్.",
+    hero_desc: "నేతాజీ ఇన్‌స్టిట్యూట్ ఆఫ్ కంప్యూటర్ ఎడ్యుకేషన్ & నైస్ అకాడమీ — సాఫ్ట్‌వేర్, హార్డ్‌వేర్ డిప్లొమాలు, నవోదయ, సైనిక్, గురుకుల & R.M.S ఎంట్రన్స్ కోచింగ్, NMMS స్కాలర్‌షిప్, CC కెమెరా స్టడీ హాల్ & హాస్టల్ మరియు ప్రతి ఆదివారం ప్రైజ్ మనీ టాలెంట్ టెస్ట్.",
     hero_cta_primary: "ఉచిత కెరీర్ గైడెన్స్ పొందండి",
     hero_cta_secondary: "టాలెంట్ టెస్ట్ వివరాలు",
     stat_1: "9001:2015 గుర్తింపు",
@@ -178,7 +178,7 @@ const TRANSLATIONS = {
     tab_all: "అన్ని కోర్సులు",
     tab_software: "సాఫ్ట్‌వేర్",
     tab_hardware: "హార్డ్‌వేర్",
-    tab_academy: "ఎంట్రన్స్ & ఫౌండేషన్",
+    tab_academy: "ఎంట్రన్స్, స్కాలర్‌షిప్ & ఫౌండేషన్",
     tab_skills: "స్కిల్స్ & ట్యూషన్స్",
     no_courses: "మీ శోధనకు సరిపోయే కోర్సులు కనుగొనబడలేదు.",
     special_pill: "అకడమిక్ సపోర్ట్",
@@ -357,7 +357,7 @@ function renderCourses() {
         <div>
           <div class="course-card__top">
             <div class="course-icon" aria-hidden="true">${course.icon}</div>
-            <span class="course-tag course-tag--${course.category}">${course.categoryLabel}</span>
+            <span class="course-tag course-tag--${course.tagVariant || course.category}">${course.categoryLabel}</span>
           </div>
           <h3 class="course-card__title">${course.title}</h3>
           <p class="course-card__te">${course.teTitle}</p>
